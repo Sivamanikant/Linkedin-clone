@@ -43,3 +43,11 @@ npm start
 Use any credentials to use the web app.
 [NOTE] It may load more, be patient.
 ```
+
+```json
+"scripts": {
+  "start": "set NODE_OPTIONS=--openssl-legacy-provider && react-scripts start",
+  "build": "set NODE_OPTIONS=--openssl-legacy-provider && react-scripts build",
+  // ...other scripts...
+}
+```
